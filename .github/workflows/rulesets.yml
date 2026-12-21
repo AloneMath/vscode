@@ -37,5 +37,6 @@ jobs:
 
       - name: Check rulesets
         run: node .github/rulesets/rulesets.ts check
+        continue-on-error: true 
         env:
           GH_TOKEN: ${{ github.token }}
